@@ -1,0 +1,23 @@
+{
+  "name": "zenith-laser-web",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "shared-ui",
+    "public-website",
+    "user-panel",
+    "web-admin"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace public-website",
+    "dev:public": "npm run dev --workspace public-website",
+    "dev:user": "npm run dev --workspace user-panel",
+    "dev:admin": "npm run dev --workspace web-admin",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
+
