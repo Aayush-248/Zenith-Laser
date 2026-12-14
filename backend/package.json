@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
-    "test": "node --test"
+    "test": "node --test",
+    "test:postman": "node test/postman-runner.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",
@@ -19,6 +20,7 @@
   },
   "devDependencies": {
     "mongodb-memory-server": "^10.2.0",
+    "newman": "^6.2.1",
     "supertest": "^7.1.4"
   }
 }

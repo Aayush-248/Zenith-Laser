@@ -39,3 +39,10 @@ npm run dev
 
 The API exposes `GET /api/v1/health`, `POST /api/v1/auth/register`, and
 `POST /api/v1/auth/login`.
+
+Run the Postman collection through Newman with:
+
+```powershell
+cd backend
+npm run test:postman
+```
